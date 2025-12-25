@@ -1,0 +1,2 @@
+C:\MY FILES\Projects\Unity Projects\KitchenChaos\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\MY FILES\Projects\Unity Projects\KitchenChaos\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

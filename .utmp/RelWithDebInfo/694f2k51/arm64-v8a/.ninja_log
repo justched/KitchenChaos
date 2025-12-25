@@ -1,0 +1,21 @@
+# ninja log v5
+1	2674	7716129330662740	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	48446512b6f9be01
+120	860	7716129312597886	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	22a1dfa4978a1a00
+76	2111	7716129324878329	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	466b68537f68123f
+11	2038	7716129323886162	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	82dc9f269ecafe2d
+862	1377	7716129317300413	C:/MY FILES/Projects/Unity Projects/KitchenChaos/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/694f2k51/obj/arm64-v8a/libswappywrapper.so	e3d1e6437559689c
+34	1964	7716129322672878	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	c0f968d3a59fdaa4
+61	2034	7716129323978029	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	3834d99da3127421
+23	2307	7716129326991077	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	7afd270bd76732cb
+94	2078	7716129324650579	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	9be07be63292eb70
+46	2491	7716129328854434	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	14ac250c37209c6b
+2675	2844	7716129332440915	C:/MY FILES/Projects/Unity Projects/KitchenChaos/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/694f2k51/obj/arm64-v8a/libgame.so	2c4491898e0ec135
+36	2362	7716169269473755	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	3834d99da3127421
+59	2390	7716169269533908	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	c0f968d3a59fdaa4
+11	2414	7716169270070093	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	82dc9f269ecafe2d
+96	2479	7716169270793538	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	9be07be63292eb70
+117	2528	7716169271284334	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	466b68537f68123f
+24	2656	7716169272561453	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	7afd270bd76732cb
+77	2891	7716169274965442	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	14ac250c37209c6b
+47	3136	7716169277402708	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	48446512b6f9be01
+3136	3311	7716169279200981	C:/MY FILES/Projects/Unity Projects/KitchenChaos/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/694f2k51/obj/arm64-v8a/libgame.so	2c4491898e0ec135
